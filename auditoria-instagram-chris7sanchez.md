@@ -6,6 +6,10 @@ incorrecta en sus dos conclusiones principales.
 
 Ventana disponible en la API: 2024-09-07 → 2026-09-06. Consultado el 2026-09-06.
 
+**Actualización 2026-12-01:** el diagnóstico sigue vigente; el plan de acción se ha reescrito
+(ver "El plan vigente"). Los datos de este documento son los del 2026-09-06 y no se han podido
+refrescar: el trial de Supermetrics caducó el 2026-09-20.
+
 ---
 
 ## El hallazgo que anula todo lo demás
@@ -239,35 +243,68 @@ sobre un tráfico que hoy es de 2.500 personas al mes.
 
 ---
 
-## La única acción de esta semana
+## El plan vigente (2026-12-01)
 
-**Publicar en el feed. Cuatro veces. Formato foto o carrusel, no reel.**
+**Un post de feed por semana, los martes. Foto + texto. Sin carrusel, sin Canva, sin reel.**
 
-Por qué esto y no otra cosa:
+Historial: la v2 pedía 4 carruseles y 8 posts al mes. Entre el 2026-09-06 y el 2026-12-01 no se
+publicó ninguno. El plan era demasiado grande — el fallo es del plan, no de quien lo ejecuta. Se
+baja el listón al mínimo que se cumple.
 
-- Tu cuenta acabó de tocar suelo (2.563 de alcance en agosto frente a 20.313 de media
-  histórica). Los 6 meses de inercia ya se han gastado.
-- La capacidad está demostrada: 61.795 views con un post.
-- El feed te da 2x el alcance de los reels.
+Por qué sigue siendo el feed:
+
+- El feed alcanza el doble que los reels en esta cuenta (13.008 vs 6.373).
+- La capacidad está demostrada: 61.795 views con un solo post.
 - Es lo único que revierte el error nº1, que causa los otros dos.
 
-**Lo que NO debes hacer esta semana:** reescribir la bio, rehacer destacados, definir tu nicho,
-montar un media kit. Todo eso lo recomendé en la v1 y todo eso es prematuro. Optimizar la
-conversión de un tráfico de 2.500 personas al mes es optimizar cero.
+**La regla que lo gobierna:** el martes se publica aunque el post no guste. Un post mediocre
+publicado bate a uno perfecto que no sale. Con 11 posts en 24 meses, el problema nunca fue la
+calidad.
 
-### Orden posterior
+**Lo que NO se toca todavía:** bio, destacados, nicho, media kit. Son palancas de conversión
+sobre un tráfico de ~2.500 personas al mes.
 
-- **Mes 1:** 12 publicaciones de feed. Mismo formato reconocible. Métrica de control:
-  **guardados**, no me gusta. Objetivo: pasar de 0,38% a >2% de guardados sobre alcance.
-- **Mes 2:** con los datos del mes 1, decidir formato definitivo → reescribir bio y destacados
-  sobre lo que los datos digan, no sobre intuición. Arreglar el enlace roto de la bio.
-- **Mes 3:** limpieza de seguidores inactivos si el engagement rate sigue penalizado, y
-  primer contacto con marcas usando alcance y guardados, nunca el número de seguidores.
+### Escalado por hitos, no por fechas
+
+| Hito | Acción |
+|---|---|
+| 4 posts cumplidos | Subir a 2/semana: martes y viernes |
+| 8 posts cumplidos | Reconectar Supermetrics y medir guardados ÷ alcance (base 0,38%, objetivo >2%) |
+| Con datos en mano | Reescribir bio y destacados; arreglar el enlace roto de la bio |
+| Engagement aún penalizado | Limpieza de seguidores inactivos |
+| Formato con tracción | Contacto con marcas usando alcance y guardados, nunca seguidores |
+
+### Post 1, listo para publicar
+
+Portada: cualquier foto del carrete — rodaje, ensayo, espejo. No la mejor, cualquiera.
+
+> Decía "eeeh" cada ocho segundos. En mi primer casting lo contó alguien por mí: 23 veces en
+> dos minutos.
+>
+> El "eeeh" no es un defecto del habla. Es miedo al silencio.
+>
+> Lo que me enseñaron en teatro: el silencio no es un hueco que hay que tapar, es una
+> herramienta. Cuando callas dos segundos antes de la frase importante, la gente se acerca.
+> Cuando rellenas con "eeeh", la gente se va.
+>
+> El ejercicio: grábate un minuto hablando de lo que quieras. Cada vez que te salga un "eeeh",
+> párate y cuenta dos. Sin disculparte, sin repetir la frase. Al principio se siente eterno. A
+> los tres días deja de sentirse.
+>
+> Llevo 15 años viviendo de hablar delante de una cámara. Esto es lo primero que arreglé.
+>
+> ¿A ti qué se te escapa cuando te pones nervioso?
+
+Temas de los siguientes martes, uno por semana: qué hacer con las manos · cómo memorizar
+6 páginas de guion en una noche · qué hago antes de salir a escena cuando me tiembla todo.
 
 ---
 
 ## Pendiente / limitaciones de los datos
 
+- **El trial de Supermetrics caducó el 2026-09-20.** Desde esa fecha no hay acceso a Insights:
+  no se puede verificar qué se publicó después del 2026-09-06 ni cómo evolucionó el alcance.
+  Reconectar cuando haya 8 posts que medir.
 - La API de Instagram Insights sólo llega a **2024-09-07**. No hay forma de comparar con las
   "temporadas buenas" anteriores.
 - `follower_count` sólo cubre 30 días y sólo da altas, no bajas. El crecimiento neto real es
